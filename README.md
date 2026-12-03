@@ -12,7 +12,8 @@ At the moment i make this (3/12/2026) Im learning Python and C#.
 Later this schoolyear im also gonne learn SQL.
 
 Lets start this journey!
-```          
+```
+<hr>
 <p align="center">
   <img width="529" height="196" alt="image" src="https://github.com/user-attachments/assets/d5c1ab4c-ddf4-483b-acd1-31347d28a96c" />
 </p>
