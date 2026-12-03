@@ -21,8 +21,9 @@ Lets start this journey!
 <hr>
 ### 📂 My Folders
 <br>
-Python 
+ 
 <p align="center">
+  Python
   <br>
   C#
   <br>
