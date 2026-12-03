@@ -22,8 +22,10 @@ Lets start this journey!
 ### 📂 My Folders
 <br>
 Python 
-<br>
-C#
-<br>
-HTML
+<p align="center">
+  <br>
+  C#
+  <br>
+  HTML
+</p>
 
