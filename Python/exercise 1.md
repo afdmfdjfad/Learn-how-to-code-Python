@@ -1,5 +1,5 @@
 # exercise 1
-<hr>
+
 U are planning to go to the movies and u are gonne order tickets each ticket is 7 $.
 When ur planning on buying more than 10 tickets u get a 5 $ discount follow the steps to achieve the correct results!
 
@@ -9,6 +9,7 @@ When ur planning on buying more than 10 tickets u get a 5 $ discount follow the 
 
 3. print the sum of the total cost included the discount if u have
 
+<hr>
 
 Need help use the hint if u need help!
 <details>
