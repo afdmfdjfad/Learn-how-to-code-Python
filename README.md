@@ -1,5 +1,5 @@
 # Learn-how-to-code-Python
-This is my journey how i learnt python
+This is my journey how i learn python and more!
 
 Hi,
 
