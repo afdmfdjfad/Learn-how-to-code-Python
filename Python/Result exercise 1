@@ -1,0 +1,11 @@
+total_tickets = int(input("How many tickets u want"))
+
+sum = 0
+discount = 0
+
+if total_tickets > 10:
+    discount = 5
+
+print(f"Tickets: {total_tickets}")
+sum = (total_tickets * 7) - discount
+print(f"Total: {som}")
