@@ -3,7 +3,7 @@ This is my journey how i learnt python
 
 Hi,
 
-My name is JC.
+```My name is **JC**.```
 I live in belgium!
 
 I follow a programing course in belgium!
