@@ -20,4 +20,10 @@ Lets start this journey!
 
 <hr>
 ### 📂 My Folders
-* [Check out my Python exercises](Python)
+<br>
+Python 
+<br>
+C#
+<br>
+HTML
+
