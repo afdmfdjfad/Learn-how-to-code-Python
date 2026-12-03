@@ -15,5 +15,5 @@ Need help use the hint if u need help!
 <details>
 <summary><b>HINT</b></summary>
 
-> [!TIP]
+> [!Hint]
 > Use the `if` structure!
