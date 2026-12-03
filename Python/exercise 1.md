@@ -1,4 +1,4 @@
-# exercise 1
+![Exercise 1](https://img.shields.io/badge/Exercise-1-blue)
 
 U are planning to go to the movies and u are gonne order tickets each ticket is 7 $.
 When ur planning on buying more than 10 tickets u get a 5 $ discount follow the steps to achieve the correct results!
