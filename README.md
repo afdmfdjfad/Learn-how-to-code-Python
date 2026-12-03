@@ -17,3 +17,7 @@ Lets start this journey!
 <p align="center">
   <img width="529" height="196" alt="image" src="https://github.com/user-attachments/assets/d5c1ab4c-ddf4-483b-acd1-31347d28a96c" />
 </p>
+
+<hr>
+### 📂 My Folders
+* [Check out my Python exercises](Python)
