@@ -8,7 +8,7 @@ I live in belgium!
 
 I follow a programing course in belgium!
 Im a student who is fascinated by the are of programing!
-At the moment i make this (3/12/2026) Im learning Python and C#.
+At the moment i make this (3/12/2026) Im learning Python and C# aaaannnnd HTML.
 Later this schoolyear im also gonne learn SQL.
 
 Lets start this journey!
